@@ -1,0 +1,296 @@
+{
+  "scope": "independent local-only reference, not OEM device or native firmware",
+  "profile_count": 14,
+  "invalid_configs_rejected": 4,
+  "tests": {
+    "clean_session": {
+      "media": {
+        "video_frames": 150,
+        "audio_frames": 283,
+        "width": 1920,
+        "height": 1080,
+        "fps": "25/1",
+        "video": "h264",
+        "audio": "aac",
+        "channels": 2
+      },
+      "events": [
+        {
+          "event": "configured",
+          "elapsed_s": 0.0,
+          "profile": "pal-fhd25-6m",
+          "connection_class": "usb",
+          "source": "synthetic"
+        },
+        {
+          "event": "connecting",
+          "elapsed_s": 0.0,
+          "attempt": 1
+        },
+        {
+          "event": "streaming",
+          "elapsed_s": 0.923,
+          "attempt": 1,
+          "frame": 11
+        },
+        {
+          "event": "attempt_end",
+          "elapsed_s": 6.031,
+          "attempt": 1,
+          "exit_code": 0,
+          "frames_reported": 150,
+          "peak_rss_mib": 229.34,
+          "reason": "exit"
+        },
+        {
+          "event": "finished",
+          "elapsed_s": 6.031,
+          "attempt": 1
+        }
+      ]
+    },
+    "automatic_recovery": {
+      "media": {
+        "video_frames": 200,
+        "audio_frames": 376,
+        "width": 1920,
+        "height": 1080,
+        "fps": "25/1",
+        "video": "h264",
+        "audio": "aac",
+        "channels": 2
+      },
+      "events": [
+        {
+          "event": "configured",
+          "elapsed_s": 0.0,
+          "profile": "pal-fhd25-6m",
+          "connection_class": "usb",
+          "source": "synthetic"
+        },
+        {
+          "event": "connecting",
+          "elapsed_s": 0.0,
+          "attempt": 1
+        },
+        {
+          "event": "streaming",
+          "elapsed_s": 0.875,
+          "attempt": 1,
+          "frame": 11
+        },
+        {
+          "event": "attempt_end",
+          "elapsed_s": 3.324,
+          "attempt": 1,
+          "exit_code": 152,
+          "frames_reported": 69,
+          "peak_rss_mib": 226.29,
+          "reason": "exit"
+        },
+        {
+          "event": "retry_wait",
+          "elapsed_s": 3.324,
+          "attempt": 1,
+          "seconds": 1.0
+        },
+        {
+          "event": "connecting",
+          "elapsed_s": 4.327,
+          "attempt": 2
+        },
+        {
+          "event": "streaming",
+          "elapsed_s": 5.199,
+          "attempt": 2,
+          "frame": 11
+        },
+        {
+          "event": "attempt_end",
+          "elapsed_s": 12.509,
+          "attempt": 2,
+          "exit_code": 0,
+          "frames_reported": 200,
+          "peak_rss_mib": 229.36,
+          "reason": "exit"
+        },
+        {
+          "event": "finished",
+          "elapsed_s": 12.509,
+          "attempt": 2
+        }
+      ]
+    },
+    "manual_stop": {
+      "media": {
+        "video_frames": 76,
+        "audio_frames": 125,
+        "width": 1920,
+        "height": 1080,
+        "fps": "25/1",
+        "video": "h264",
+        "audio": "aac",
+        "channels": 2
+      },
+      "events": [
+        {
+          "event": "configured",
+          "elapsed_s": 0.0,
+          "profile": "pal-fhd25-6m",
+          "connection_class": "usb",
+          "source": "synthetic"
+        },
+        {
+          "event": "connecting",
+          "elapsed_s": 0.0,
+          "attempt": 1
+        },
+        {
+          "event": "streaming",
+          "elapsed_s": 0.841,
+          "attempt": 1,
+          "frame": 11
+        },
+        {
+          "event": "stopping",
+          "elapsed_s": 2.579,
+          "attempt": 1
+        },
+        {
+          "event": "attempt_end",
+          "elapsed_s": 2.943,
+          "attempt": 1,
+          "exit_code": 255,
+          "frames_reported": 76,
+          "peak_rss_mib": 232.32,
+          "reason": "requested"
+        },
+        {
+          "event": "stopped",
+          "elapsed_s": 2.944
+        }
+      ]
+    },
+    "bounded_failure": {
+      "events": [
+        {
+          "event": "configured",
+          "elapsed_s": 0.0,
+          "profile": "pal-fhd25-6m",
+          "connection_class": "usb",
+          "source": "synthetic"
+        },
+        {
+          "event": "connecting",
+          "elapsed_s": 0.0,
+          "attempt": 1
+        },
+        {
+          "event": "attempt_end",
+          "elapsed_s": 0.206,
+          "attempt": 1,
+          "exit_code": 145,
+          "frames_reported": 0,
+          "peak_rss_mib": 34.79,
+          "reason": "exit"
+        },
+        {
+          "event": "retry_wait",
+          "elapsed_s": 0.206,
+          "attempt": 1,
+          "seconds": 1.0
+        },
+        {
+          "event": "connecting",
+          "elapsed_s": 1.207,
+          "attempt": 2
+        },
+        {
+          "event": "attempt_end",
+          "elapsed_s": 1.309,
+          "attempt": 2,
+          "exit_code": 145,
+          "frames_reported": 0,
+          "peak_rss_mib": 0.59,
+          "reason": "exit"
+        },
+        {
+          "event": "retry_wait",
+          "elapsed_s": 1.31,
+          "attempt": 2,
+          "seconds": 2.0
+        },
+        {
+          "event": "connecting",
+          "elapsed_s": 3.314,
+          "attempt": 3
+        },
+        {
+          "event": "attempt_end",
+          "elapsed_s": 3.521,
+          "attempt": 3,
+          "exit_code": 145,
+          "frames_reported": 0,
+          "peak_rss_mib": 31.85,
+          "reason": "exit"
+        },
+        {
+          "event": "failed",
+          "elapsed_s": 3.521,
+          "reason": "retry_limit"
+        }
+      ]
+    },
+    "trusted_rtmps": {
+      "media": {
+        "video_frames": 150,
+        "audio_frames": 283,
+        "width": 1920,
+        "height": 1080,
+        "fps": "25/1",
+        "video": "h264",
+        "audio": "aac",
+        "channels": 2
+      },
+      "tls": {
+        "TLS": "TLSv1.3",
+        "cipher": "TLS_AES_256_GCM_SHA384"
+      },
+      "events": [
+        {
+          "event": "configured",
+          "elapsed_s": 0.0,
+          "profile": "pal-fhd25-6m",
+          "connection_class": "usb",
+          "source": "synthetic"
+        },
+        {
+          "event": "connecting",
+          "elapsed_s": 0.0,
+          "attempt": 1
+        },
+        {
+          "event": "streaming",
+          "elapsed_s": 0.933,
+          "attempt": 1,
+          "frame": 11
+        },
+        {
+          "event": "attempt_end",
+          "elapsed_s": 6.133,
+          "attempt": 1,
+          "exit_code": 0,
+          "frames_reported": 150,
+          "peak_rss_mib": 230.34,
+          "reason": "exit"
+        },
+        {
+          "event": "finished",
+          "elapsed_s": 6.133,
+          "attempt": 1
+        }
+      ]
+    }
+  },
+  "pass": true
+}
