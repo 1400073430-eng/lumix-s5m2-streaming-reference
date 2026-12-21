@@ -1,0 +1,99 @@
+{
+  "scope": "independent synthetic reference only, not a camera or firmware test",
+  "suite": "timing",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux",
+    "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 7.1.6-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers",
+    "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)",
+    "Pillow": "13.0.0",
+    "psutil": "7.2.2"
+  },
+  "pass": true,
+  "timing": {
+    "scope": "720p25 synthetic local software video timing, pre-encode frame log to decoded frame log; no camera or network loss; receiver probe limited to 300ms; no concurrent endurance test",
+    "results": [
+      {
+        "case": "baseline",
+        "source_frames": 200,
+        "decoded_frames": 200,
+        "matched_frames": 200,
+        "first_frame_ms": 473.154,
+        "median_ms": 963.188,
+        "p95_ms": 969.816,
+        "sampled_peak_rss_mib": 124.13,
+        "sampled_cpu_core_equiv": 0.42,
+        "sender_exit": 0,
+        "receiver_exit": 0,
+        "pass": true
+      },
+      {
+        "case": "two_worker_pressure",
+        "source_frames": 200,
+        "decoded_frames": 200,
+        "matched_frames": 200,
+        "first_frame_ms": 467.851,
+        "median_ms": 965.297,
+        "p95_ms": 974.074,
+        "sampled_peak_rss_mib": 125.58,
+        "sampled_cpu_core_equiv": 0.45,
+        "sender_exit": 0,
+        "receiver_exit": 0,
+        "pass": true
+      }
+    ],
+    "pass": true
+  },
+  "jitter": {
+    "scope": "synthetic local application data forwarding with bounded delays and pauses; no packet loss/reordering or physical network",
+    "relay": {
+      "delayed_chunks": 622,
+      "forwarded_bytes": 7725566,
+      "pauses_s": [
+        0.6,
+        0.6
+      ]
+    },
+    "video_frames": 250,
+    "audio_frames": 470,
+    "decode_ok": true,
+    "sender_exit": 0,
+    "receiver_exit": 0,
+    "events": [
+      {
+        "event": "configured",
+        "elapsed_s": 0.0,
+        "profile": "pal-fhd25-6m",
+        "connection_class": "usb",
+        "source": "synthetic"
+      },
+      {
+        "event": "connecting",
+        "elapsed_s": 0.0,
+        "attempt": 1
+      },
+      {
+        "event": "streaming",
+        "elapsed_s": 0.938,
+        "attempt": 1,
+        "frame": 11
+      },
+      {
+        "event": "attempt_end",
+        "elapsed_s": 10.057,
+        "attempt": 1,
+        "exit_code": 0,
+        "frames_reported": 250,
+        "peak_rss_mib": 232.34,
+        "reason": "exit"
+      },
+      {
+        "event": "finished",
+        "elapsed_s": 10.057,
+        "attempt": 1
+      }
+    ],
+    "pass": true
+  }
+}
