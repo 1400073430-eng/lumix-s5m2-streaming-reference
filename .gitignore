@@ -30,3 +30,10 @@ __pycache__/
 capture.*
 heartbeat.json
 error.json
+
+# Local run results; checked-in reference evidence is explicitly named.
+local-*.json
+reproduction-result.json
+results.json
+timing-result.json
+jitter-result.json
