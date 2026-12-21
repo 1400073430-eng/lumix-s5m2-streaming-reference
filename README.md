@@ -18,7 +18,13 @@
 
 完整边界、测试细节和复测方法见 [扩展验收报告](extended-validation.md)；数据见 [基础证据](evidence.json)、[集成测试](test-results.json) 和 [扩展结构化证据](extended-evidence.json)。
 
-## 复测
+## 一键复测
+
+详见 [复现指南](REPRODUCE.md)，含依赖版本、原始输入生成方法和验收标准。使用 `python -m pip install -r requirements.txt` 安装 Python 依赖；运行 `python reproduce.py --suite full --output local-full.json`。`quick` 执行接口、媒体和传输回归；`timing` 执行本地时延与应用层抖动实验；`soak` 独立执行30分钟连续验收。
+
+最新复现证据：[full 套件](reproduce-full.json) · [timing 套件](reproduce-timing.json)。
+
+## 单项复测
 
 依赖 Python 3、Pillow、psutil、FFmpeg/FFprobe（libx264、AAC、RTMP(S)）与 OpenSSL。请在本地测试环境使用合成素材。
 
@@ -36,4 +42,4 @@
 - [Panasonic LUMIX SDK](https://av.jpn.support.panasonic.com/support/global/cs/soft/tool/sdk.html)
 - [Panasonic S5II HDMI output](https://eww.pavc.panasonic.co.jp/dscoi/DC-S5M2/html/DC-S5M2_DVQP2839_eng/0101.html)
 
-公开浏览不等于授予额外软件再分发许可。厂商资料请循官方授权方式取得。
+本仓库原创软件和文档采用 [MIT License](LICENSE)。厂商资料及第三方组件仍适用各自许可。
