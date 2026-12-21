@@ -1,0 +1,572 @@
+{
+  "ntsc-profiles": {
+    "scope": "independent reference, not OEM; software encoder bitrate tolerance chosen 15%",
+    "modes": [
+      {
+        "mode": "fhd30-6M",
+        "video": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": "30000/1001",
+        "frames": 240,
+        "expected_frames": 240,
+        "audio": "aac",
+        "audio_frames": 377,
+        "channels": 2,
+        "sample_rate": 48000,
+        "video_payload_mbps": 6.066,
+        "nominal_mbps": 6.0,
+        "decode_ok": true,
+        "sha256": "8094a91096523e603678ed626748a6bb89be623511f80d7ffe0db6ae6e7e25d4",
+        "pass": true
+      },
+      {
+        "mode": "hd30-4M",
+        "video": "h264",
+        "width": 1280,
+        "height": 720,
+        "fps": "30000/1001",
+        "frames": 240,
+        "expected_frames": 240,
+        "audio": "aac",
+        "audio_frames": 377,
+        "channels": 2,
+        "sample_rate": 48000,
+        "video_payload_mbps": 4.047,
+        "nominal_mbps": 4.0,
+        "decode_ok": true,
+        "sha256": "fd7f20b0e86565d1c8f411b72644276ba2d89b5fbd1d5628bbda7ac9ce80890c",
+        "pass": true
+      },
+      {
+        "mode": "4k30-12.5M",
+        "video": "h264",
+        "width": 3840,
+        "height": 2160,
+        "fps": "30000/1001",
+        "frames": 240,
+        "expected_frames": 240,
+        "audio": "aac",
+        "audio_frames": 377,
+        "channels": 2,
+        "sample_rate": 48000,
+        "video_payload_mbps": 12.615,
+        "nominal_mbps": 12.5,
+        "decode_ok": true,
+        "sha256": "bb24ace8d682028cebe68305f9ae448359931a3b98ca7138910f6cdb3f2dfbc9",
+        "pass": true
+      },
+      {
+        "mode": "fhd60-16M",
+        "video": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": "60000/1001",
+        "frames": 480,
+        "expected_frames": 480,
+        "audio": "aac",
+        "audio_frames": 377,
+        "channels": 2,
+        "sample_rate": 48000,
+        "video_payload_mbps": 16.353,
+        "nominal_mbps": 16.0,
+        "decode_ok": true,
+        "sha256": "d728dc36dc7bf55928e7abe1ab480fdb72282699f8c09226ecec319e0b64cab4",
+        "pass": true
+      },
+      {
+        "mode": "fhd60-8M",
+        "video": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": "60000/1001",
+        "frames": 480,
+        "expected_frames": 480,
+        "audio": "aac",
+        "audio_frames": 377,
+        "channels": 2,
+        "sample_rate": 48000,
+        "video_payload_mbps": 8.156,
+        "nominal_mbps": 8.0,
+        "decode_ok": true,
+        "sha256": "a9b521300c9676286a7a735bc9392e994978f49ff6ef06b988c61a4a03626d43",
+        "pass": true
+      },
+      {
+        "mode": "fhd30-3M",
+        "video": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": "30000/1001",
+        "frames": 240,
+        "expected_frames": 240,
+        "audio": "aac",
+        "audio_frames": 377,
+        "channels": 2,
+        "sample_rate": 48000,
+        "video_payload_mbps": 3.026,
+        "nominal_mbps": 3.0,
+        "decode_ok": true,
+        "sha256": "412687b2a77c95efe4123ed33db707701a48ac2bacdaef6a896a452b7d3cbfc7",
+        "pass": true
+      },
+      {
+        "mode": "hd60-6M",
+        "video": "h264",
+        "width": 1280,
+        "height": 720,
+        "fps": "60000/1001",
+        "frames": 480,
+        "expected_frames": 480,
+        "audio": "aac",
+        "audio_frames": 377,
+        "channels": 2,
+        "sample_rate": 48000,
+        "video_payload_mbps": 6.128,
+        "nominal_mbps": 6.0,
+        "decode_ok": true,
+        "sha256": "33a869914a6c77783569235304fde414da9e170d6ab337cc9c068eeb7dcca12b",
+        "pass": true
+      }
+    ]
+  },
+  "pal-performance": {
+    "scope": "cloud independent synthetic media test, not embedded hardware; RSS and CPU sampled at 100ms, speed includes process startup and encoder completion",
+    "modes": [
+      {
+        "mode": "4k25-12.5M",
+        "width": 3840,
+        "height": 2160,
+        "fps": "25/1",
+        "frames": 200,
+        "expected": 200,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "channels": 2,
+        "audio_frames": 376,
+        "measured_mbps": 12.689,
+        "nominal_mbps": 12.5,
+        "peak_RSS_MiB": 944.4,
+        "sampled_cpu_seconds": 19.07,
+        "wall_seconds": 5.66,
+        "encode_fps": 35.3,
+        "realtime_speed": 1.41,
+        "decode_ok": true,
+        "pass": true
+      },
+      {
+        "mode": "fhd50-16M",
+        "width": 1920,
+        "height": 1080,
+        "fps": "50/1",
+        "frames": 400,
+        "expected": 400,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "channels": 2,
+        "audio_frames": 376,
+        "measured_mbps": 16.327,
+        "nominal_mbps": 16.0,
+        "peak_RSS_MiB": 289.8,
+        "sampled_cpu_seconds": 15.8,
+        "wall_seconds": 4.7,
+        "encode_fps": 85.1,
+        "realtime_speed": 1.7,
+        "decode_ok": true,
+        "pass": true
+      },
+      {
+        "mode": "fhd50-8M",
+        "width": 1920,
+        "height": 1080,
+        "fps": "50/1",
+        "frames": 400,
+        "expected": 400,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "channels": 2,
+        "audio_frames": 376,
+        "measured_mbps": 8.162,
+        "nominal_mbps": 8.0,
+        "peak_RSS_MiB": 289.5,
+        "sampled_cpu_seconds": 11.48,
+        "wall_seconds": 3.25,
+        "encode_fps": 123.2,
+        "realtime_speed": 2.46,
+        "decode_ok": true,
+        "pass": true
+      },
+      {
+        "mode": "fhd25-6M",
+        "width": 1920,
+        "height": 1080,
+        "fps": "25/1",
+        "frames": 200,
+        "expected": 200,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "channels": 2,
+        "audio_frames": 376,
+        "measured_mbps": 6.003,
+        "nominal_mbps": 6.0,
+        "peak_RSS_MiB": 289.7,
+        "sampled_cpu_seconds": 8.54,
+        "wall_seconds": 2.64,
+        "encode_fps": 75.9,
+        "realtime_speed": 3.03,
+        "decode_ok": true,
+        "pass": true
+      },
+      {
+        "mode": "fhd25-3M",
+        "width": 1920,
+        "height": 1080,
+        "fps": "25/1",
+        "frames": 200,
+        "expected": 200,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "channels": 2,
+        "audio_frames": 376,
+        "measured_mbps": 3.012,
+        "nominal_mbps": 3.0,
+        "peak_RSS_MiB": 289.5,
+        "sampled_cpu_seconds": 5.81,
+        "wall_seconds": 1.75,
+        "encode_fps": 114.5,
+        "realtime_speed": 4.58,
+        "decode_ok": true,
+        "pass": true
+      },
+      {
+        "mode": "hd50-6M",
+        "width": 1280,
+        "height": 720,
+        "fps": "50/1",
+        "frames": 400,
+        "expected": 400,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "channels": 2,
+        "audio_frames": 376,
+        "measured_mbps": 6.133,
+        "nominal_mbps": 6.0,
+        "peak_RSS_MiB": 157.1,
+        "sampled_cpu_seconds": 8.86,
+        "wall_seconds": 2.66,
+        "encode_fps": 150.5,
+        "realtime_speed": 3.01,
+        "decode_ok": true,
+        "pass": true
+      },
+      {
+        "mode": "hd25-4M",
+        "width": 1280,
+        "height": 720,
+        "fps": "25/1",
+        "frames": 200,
+        "expected": 200,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "channels": 2,
+        "audio_frames": 376,
+        "measured_mbps": 4.017,
+        "nominal_mbps": 4.0,
+        "peak_RSS_MiB": 157.3,
+        "sampled_cpu_seconds": 3.8,
+        "wall_seconds": 1.21,
+        "encode_fps": 165.4,
+        "realtime_speed": 6.62,
+        "decode_ok": true,
+        "pass": true
+      }
+    ]
+  },
+  "recovery": {
+    "scope": "local independent software controller; receiver process deliberate shutdown; not actual camera or OEM recovery; not packet-loss network emulation",
+    "recovery_time_to_250k_bytes_s": [
+      2.007,
+      2.105
+    ],
+    "attempts": 5,
+    "manual_stop_stable": true,
+    "captures": [
+      {
+        "file": "session-1.flv",
+        "video_frames": 146,
+        "audio_frames": 228,
+        "video": "h264",
+        "audio": "aac",
+        "channels": 2,
+        "decode_ok": true
+      },
+      {
+        "file": "session-2.flv",
+        "video_frames": 146,
+        "audio_frames": 228,
+        "video": "h264",
+        "audio": "aac",
+        "channels": 2,
+        "decode_ok": true
+      },
+      {
+        "file": "session-3.flv",
+        "video_frames": 150,
+        "audio_frames": 219,
+        "video": "h264",
+        "audio": "aac",
+        "channels": 2,
+        "decode_ok": true
+      }
+    ],
+    "events": [
+      {
+        "event": "receiver_available",
+        "t_s": 0.002,
+        "session": 1
+      },
+      {
+        "event": "connecting",
+        "t_s": 0.503,
+        "attempt": 1
+      },
+      {
+        "event": "media_received",
+        "t_s": 2.412,
+        "session": 1,
+        "attempt": 1
+      },
+      {
+        "event": "simulate_receiver_shutdown",
+        "t_s": 5.413,
+        "session": 1
+      },
+      {
+        "event": "connection_ended",
+        "t_s": 6.04,
+        "attempt": 1,
+        "code": 152
+      },
+      {
+        "event": "retry",
+        "t_s": 7.041,
+        "attempt": 2
+      },
+      {
+        "event": "connecting",
+        "t_s": 7.041,
+        "attempt": 2
+      },
+      {
+        "event": "connection_ended",
+        "t_s": 7.142,
+        "attempt": 2,
+        "code": 145
+      },
+      {
+        "event": "receiver_available",
+        "t_s": 7.882,
+        "session": 2
+      },
+      {
+        "event": "retry",
+        "t_s": 8.142,
+        "attempt": 3
+      },
+      {
+        "event": "connecting",
+        "t_s": 8.142,
+        "attempt": 3
+      },
+      {
+        "event": "media_received",
+        "t_s": 9.889,
+        "session": 2,
+        "attempt": 3
+      },
+      {
+        "event": "simulate_receiver_shutdown",
+        "t_s": 12.889,
+        "session": 2
+      },
+      {
+        "event": "connection_ended",
+        "t_s": 13.557,
+        "attempt": 3,
+        "code": 152
+      },
+      {
+        "event": "retry",
+        "t_s": 14.558,
+        "attempt": 4
+      },
+      {
+        "event": "connecting",
+        "t_s": 14.559,
+        "attempt": 4
+      },
+      {
+        "event": "connection_ended",
+        "t_s": 14.762,
+        "attempt": 4,
+        "code": 145
+      },
+      {
+        "event": "receiver_available",
+        "t_s": 15.464,
+        "session": 3
+      },
+      {
+        "event": "retry",
+        "t_s": 15.762,
+        "attempt": 5
+      },
+      {
+        "event": "connecting",
+        "t_s": 15.762,
+        "attempt": 5
+      },
+      {
+        "event": "media_received",
+        "t_s": 17.569,
+        "session": 3,
+        "attempt": 5
+      },
+      {
+        "event": "manual_stop_requested",
+        "t_s": 20.569
+      },
+      {
+        "event": "stopped",
+        "t_s": 20.733,
+        "attempt": 5
+      },
+      {
+        "event": "stop_stable",
+        "t_s": 23.735,
+        "stable": true
+      }
+    ],
+    "pass": true
+  },
+  "rtmp-continuous": {
+    "scope": "independent live software stream, local loopback only; no camera or firmware; restart is explicit new session, not automatic reconnect; A/V PTS alignment only",
+    "runs": [
+      {
+        "run": "continuous",
+        "duration_target_s": 59.99326666666666,
+        "wall_seconds": 59.763,
+        "receiver_exit": 0,
+        "streams": {
+          "video": {
+            "sent": 1798,
+            "received": 1798,
+            "all_hashes_match": true,
+            "pts_start": 0.021,
+            "pts_end": 60.014,
+            "max_pts_gap_s": 0.034,
+            "dts_increase": true
+          },
+          "audio": {
+            "sent": 2814,
+            "received": 2814,
+            "all_hashes_match": true,
+            "pts_start": 0.0,
+            "pts_end": 60.031,
+            "max_pts_gap_s": 0.022,
+            "dts_increase": true
+          }
+        },
+        "decoded_video_frames": 1798,
+        "expected_video_frames": 1798,
+        "decoded_audio_frames": 2814,
+        "channels": 2,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "video_resolution": [
+          1920,
+          1080
+        ],
+        "fps": "30000/1001",
+        "av_start_delta_ms": 21.0,
+        "av_end_delta_ms": 17.0,
+        "decode_ok": true,
+        "pass": true
+      },
+      {
+        "run": "restart",
+        "duration_target_s": 12.012,
+        "wall_seconds": 11.722,
+        "receiver_exit": 0,
+        "streams": {
+          "video": {
+            "sent": 360,
+            "received": 360,
+            "all_hashes_match": true,
+            "pts_start": 0.021,
+            "pts_end": 12.033,
+            "max_pts_gap_s": 0.034,
+            "dts_increase": true
+          },
+          "audio": {
+            "sent": 565,
+            "received": 565,
+            "all_hashes_match": true,
+            "pts_start": 0.0,
+            "pts_end": 12.053,
+            "max_pts_gap_s": 0.022,
+            "dts_increase": true
+          }
+        },
+        "decoded_video_frames": 360,
+        "expected_video_frames": 360,
+        "decoded_audio_frames": 565,
+        "channels": 2,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "video_resolution": [
+          1920,
+          1080
+        ],
+        "fps": "30000/1001",
+        "av_start_delta_ms": 21.0,
+        "av_end_delta_ms": 20.0,
+        "decode_ok": true,
+        "pass": true
+      }
+    ]
+  },
+  "rtmps-120s": {
+    "scope": "independent loopback TLS relay and synthetic media; not OEM camera, ephemeral local certificate",
+    "negative_control_rejected": true,
+    "transport": {
+      "tls_version": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "bytes_client_to_receiver": 92775815
+    },
+    "receiver_exit": 0,
+    "elapsed_s": 120.194,
+    "sender_peak_RSS_MiB": 253.5,
+    "sender_sampled_cpu_s": 88.28,
+    "average_cpu_core_equivalents": 0.73,
+    "decoded_video_frames": 3000,
+    "decoded_audio_frames": 5626,
+    "av": {
+      "video": {
+        "received": 3000,
+        "start": 0.021,
+        "end": 120.021,
+        "pts_increasing": true
+      },
+      "audio": {
+        "received": 5626,
+        "start": 0.0,
+        "end": 120.021,
+        "pts_increasing": true
+      }
+    },
+    "decode_ok": true,
+    "end_av_delta_ms": 0.0,
+    "pass": true
+  }
+}
