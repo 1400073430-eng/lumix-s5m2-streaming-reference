@@ -1,0 +1,753 @@
+{
+  "scope": "independent synthetic reference only, not a camera or firmware test",
+  "suite": "full",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux",
+    "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 7.1.6-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers",
+    "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)",
+    "Pillow": "13.0.0",
+    "psutil": "7.2.2"
+  },
+  "pass": true,
+  "raw_inputs": {
+    "positive": [
+      {
+        "width": 1280,
+        "height": 720,
+        "fps": "25/1",
+        "pixel_format": "yuv420p",
+        "video": "h264",
+        "audio": "aac",
+        "channels": 2,
+        "sample_rate": 48000,
+        "video_frames": 50,
+        "audio_frames": 95,
+        "decode_ok": true,
+        "input": "yuv420p",
+        "input_frames": 50,
+        "pass": true
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "fps": "25/1",
+        "pixel_format": "yuv420p",
+        "video": "h264",
+        "audio": "aac",
+        "channels": 2,
+        "sample_rate": 48000,
+        "video_frames": 50,
+        "audio_frames": 95,
+        "decode_ok": true,
+        "input": "nv12",
+        "input_frames": 50,
+        "pass": true
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "fps": "25/1",
+        "pixel_format": "yuv420p",
+        "video": "h264",
+        "audio": "aac",
+        "channels": 2,
+        "sample_rate": 48000,
+        "video_frames": 50,
+        "audio_frames": 95,
+        "decode_ok": true,
+        "input": "yuyv422",
+        "input_frames": 50,
+        "pass": true
+      }
+    ],
+    "negative": [
+      {
+        "case": "truncated_video",
+        "rejected": true
+      },
+      {
+        "case": "odd_width",
+        "rejected": true
+      },
+      {
+        "case": "unsupported_format",
+        "rejected": true
+      },
+      {
+        "case": "audio_mismatch",
+        "rejected": true
+      }
+    ],
+    "pass": true
+  },
+  "jpeg": {
+    "scope": "synthetic JPEG sequences and synthetic silence; no SDK DLL execution, no real camera, local loopback only",
+    "cases": [
+      {
+        "input_size": [
+          640,
+          480
+        ],
+        "input_frames": 100,
+        "fps": 25,
+        "output_size": [
+          1280,
+          720
+        ],
+        "audio_source": "synthetic silence, not camera audio",
+        "decoded_video_frames": 100,
+        "decoded_audio_frames": 188,
+        "video_codec": "h264",
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_codec": "aac",
+        "audio_channels": 2,
+        "decode_ok": true,
+        "max_display_pts_gap_s": 0.04,
+        "receiver_bytes": 156334,
+        "pass": true
+      },
+      {
+        "input_size": [
+          1280,
+          720
+        ],
+        "input_frames": 100,
+        "fps": 25,
+        "output_size": [
+          1280,
+          720
+        ],
+        "audio_source": "synthetic silence, not camera audio",
+        "decoded_video_frames": 100,
+        "decoded_audio_frames": 188,
+        "video_codec": "h264",
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_codec": "aac",
+        "audio_channels": 2,
+        "decode_ok": true,
+        "max_display_pts_gap_s": 0.04,
+        "receiver_bytes": 64081,
+        "pass": true
+      },
+      {
+        "input_size": [
+          1920,
+          1080
+        ],
+        "input_frames": 120,
+        "fps": 30,
+        "output_size": [
+          1280,
+          720
+        ],
+        "audio_source": "synthetic silence, not camera audio",
+        "decoded_video_frames": 120,
+        "decoded_audio_frames": 188,
+        "video_codec": "h264",
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_codec": "aac",
+        "audio_channels": 2,
+        "decode_ok": true,
+        "max_display_pts_gap_s": 0.034,
+        "receiver_bytes": 60548,
+        "pass": true
+      }
+    ],
+    "negative_cases": [
+      {
+        "case": "truncated JPEG",
+        "rejected": true
+      },
+      {
+        "case": "non-JPEG",
+        "rejected": true
+      },
+      {
+        "case": "corrupt JPEG",
+        "rejected": true
+      },
+      {
+        "case": "non-loopback destination",
+        "rejected": true
+      },
+      {
+        "case": "missing frame index",
+        "rejected": true
+      },
+      {
+        "case": "resolution change",
+        "rejected": true
+      }
+    ],
+    "pass": true
+  },
+  "integration": {
+    "scope": "independent local-only reference, not OEM device or native firmware",
+    "profile_count": 14,
+    "invalid_configs_rejected": 4,
+    "tests": {
+      "clean_session": {
+        "media": {
+          "video_frames": 150,
+          "audio_frames": 283,
+          "width": 1920,
+          "height": 1080,
+          "fps": "25/1",
+          "video": "h264",
+          "audio": "aac",
+          "channels": 2
+        },
+        "events": [
+          {
+            "event": "configured",
+            "elapsed_s": 0.001,
+            "profile": "pal-fhd25-6m",
+            "connection_class": "usb",
+            "source": "synthetic"
+          },
+          {
+            "event": "connecting",
+            "elapsed_s": 0.001,
+            "attempt": 1
+          },
+          {
+            "event": "streaming",
+            "elapsed_s": 0.859,
+            "attempt": 1,
+            "frame": 11
+          },
+          {
+            "event": "attempt_end",
+            "elapsed_s": 6.047,
+            "attempt": 1,
+            "exit_code": 0,
+            "frames_reported": 150,
+            "peak_rss_mib": 223.34,
+            "reason": "exit"
+          },
+          {
+            "event": "finished",
+            "elapsed_s": 6.048,
+            "attempt": 1
+          }
+        ]
+      },
+      "automatic_recovery": {
+        "media": {
+          "video_frames": 200,
+          "audio_frames": 376,
+          "width": 1920,
+          "height": 1080,
+          "fps": "25/1",
+          "video": "h264",
+          "audio": "aac",
+          "channels": 2
+        },
+        "events": [
+          {
+            "event": "configured",
+            "elapsed_s": 0.0,
+            "profile": "pal-fhd25-6m",
+            "connection_class": "usb",
+            "source": "synthetic"
+          },
+          {
+            "event": "connecting",
+            "elapsed_s": 0.0,
+            "attempt": 1
+          },
+          {
+            "event": "streaming",
+            "elapsed_s": 0.879,
+            "attempt": 1,
+            "frame": 11
+          },
+          {
+            "event": "attempt_end",
+            "elapsed_s": 3.549,
+            "attempt": 1,
+            "exit_code": 152,
+            "frames_reported": 64,
+            "peak_rss_mib": 223.31,
+            "reason": "exit"
+          },
+          {
+            "event": "retry_wait",
+            "elapsed_s": 3.549,
+            "attempt": 1,
+            "seconds": 1.0
+          },
+          {
+            "event": "connecting",
+            "elapsed_s": 4.555,
+            "attempt": 2
+          },
+          {
+            "event": "streaming",
+            "elapsed_s": 5.521,
+            "attempt": 2,
+            "frame": 11
+          },
+          {
+            "event": "attempt_end",
+            "elapsed_s": 12.631,
+            "attempt": 2,
+            "exit_code": 0,
+            "frames_reported": 200,
+            "peak_rss_mib": 226.32,
+            "reason": "exit"
+          },
+          {
+            "event": "finished",
+            "elapsed_s": 12.631,
+            "attempt": 2
+          }
+        ]
+      },
+      "manual_stop": {
+        "media": {
+          "video_frames": 76,
+          "audio_frames": 135,
+          "width": 1920,
+          "height": 1080,
+          "fps": "25/1",
+          "video": "h264",
+          "audio": "aac",
+          "channels": 2
+        },
+        "events": [
+          {
+            "event": "configured",
+            "elapsed_s": 0.0,
+            "profile": "pal-fhd25-6m",
+            "connection_class": "usb",
+            "source": "synthetic"
+          },
+          {
+            "event": "connecting",
+            "elapsed_s": 0.0,
+            "attempt": 1
+          },
+          {
+            "event": "streaming",
+            "elapsed_s": 0.875,
+            "attempt": 1,
+            "frame": 11
+          },
+          {
+            "event": "stopping",
+            "elapsed_s": 2.563,
+            "attempt": 1
+          },
+          {
+            "event": "attempt_end",
+            "elapsed_s": 3.037,
+            "attempt": 1,
+            "exit_code": 255,
+            "frames_reported": 76,
+            "peak_rss_mib": 229.29,
+            "reason": "requested"
+          },
+          {
+            "event": "stopped",
+            "elapsed_s": 3.038
+          }
+        ]
+      },
+      "bounded_failure": {
+        "events": [
+          {
+            "event": "configured",
+            "elapsed_s": 0.0,
+            "profile": "pal-fhd25-6m",
+            "connection_class": "usb",
+            "source": "synthetic"
+          },
+          {
+            "event": "connecting",
+            "elapsed_s": 0.0,
+            "attempt": 1
+          },
+          {
+            "event": "attempt_end",
+            "elapsed_s": 0.202,
+            "attempt": 1,
+            "exit_code": 145,
+            "frames_reported": 0,
+            "peak_rss_mib": 33.64,
+            "reason": "exit"
+          },
+          {
+            "event": "retry_wait",
+            "elapsed_s": 0.202,
+            "attempt": 1,
+            "seconds": 1.0
+          },
+          {
+            "event": "connecting",
+            "elapsed_s": 1.204,
+            "attempt": 2
+          },
+          {
+            "event": "attempt_end",
+            "elapsed_s": 1.408,
+            "attempt": 2,
+            "exit_code": 145,
+            "frames_reported": 0,
+            "peak_rss_mib": 25.24,
+            "reason": "exit"
+          },
+          {
+            "event": "retry_wait",
+            "elapsed_s": 1.408,
+            "attempt": 2,
+            "seconds": 2.0
+          },
+          {
+            "event": "connecting",
+            "elapsed_s": 3.409,
+            "attempt": 3
+          },
+          {
+            "event": "attempt_end",
+            "elapsed_s": 3.612,
+            "attempt": 3,
+            "exit_code": 145,
+            "frames_reported": 0,
+            "peak_rss_mib": 28.63,
+            "reason": "exit"
+          },
+          {
+            "event": "failed",
+            "elapsed_s": 3.612,
+            "reason": "retry_limit"
+          }
+        ]
+      },
+      "trusted_rtmps": {
+        "media": {
+          "video_frames": 150,
+          "audio_frames": 283,
+          "width": 1920,
+          "height": 1080,
+          "fps": "25/1",
+          "video": "h264",
+          "audio": "aac",
+          "channels": 2
+        },
+        "tls": {
+          "TLS": "TLSv1.3",
+          "cipher": "TLS_AES_256_GCM_SHA384"
+        },
+        "events": [
+          {
+            "event": "configured",
+            "elapsed_s": 0.0,
+            "profile": "pal-fhd25-6m",
+            "connection_class": "usb",
+            "source": "synthetic"
+          },
+          {
+            "event": "connecting",
+            "elapsed_s": 0.0,
+            "attempt": 1
+          },
+          {
+            "event": "streaming",
+            "elapsed_s": 0.996,
+            "attempt": 1,
+            "frame": 11
+          },
+          {
+            "event": "attempt_end",
+            "elapsed_s": 6.271,
+            "attempt": 1,
+            "exit_code": 0,
+            "frames_reported": 150,
+            "peak_rss_mib": 224.34,
+            "reason": "exit"
+          },
+          {
+            "event": "finished",
+            "elapsed_s": 6.271,
+            "attempt": 1
+          }
+        ]
+      }
+    },
+    "pass": true
+  },
+  "matrix": [
+    {
+      "width": 3840,
+      "height": 2160,
+      "fps": "30000/1001",
+      "pixel_format": "yuv420p",
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "sample_rate": 48000,
+      "video_frames": 240,
+      "audio_frames": 376,
+      "decode_ok": true,
+      "profile": "ntsc-4k30-12.5m",
+      "expected_video_frames": 240,
+      "target_mbps": 12.5,
+      "container_mbps": 12.848,
+      "encode_wall_s": 7.479,
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "fps": "60000/1001",
+      "pixel_format": "yuv420p",
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "sample_rate": 48000,
+      "video_frames": 480,
+      "audio_frames": 376,
+      "decode_ok": true,
+      "profile": "ntsc-fhd60-16m",
+      "expected_video_frames": 480,
+      "target_mbps": 16,
+      "container_mbps": 16.51,
+      "encode_wall_s": 3.522,
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "fps": "60000/1001",
+      "pixel_format": "yuv420p",
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "sample_rate": 48000,
+      "video_frames": 480,
+      "audio_frames": 376,
+      "decode_ok": true,
+      "profile": "ntsc-fhd60-8m",
+      "expected_video_frames": 480,
+      "target_mbps": 8,
+      "container_mbps": 8.315,
+      "encode_wall_s": 4.171,
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "fps": "30000/1001",
+      "pixel_format": "yuv420p",
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "sample_rate": 48000,
+      "video_frames": 240,
+      "audio_frames": 376,
+      "decode_ok": true,
+      "profile": "ntsc-fhd30-6m",
+      "expected_video_frames": 240,
+      "target_mbps": 6,
+      "container_mbps": 6.185,
+      "encode_wall_s": 2.975,
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "fps": "30000/1001",
+      "pixel_format": "yuv420p",
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "sample_rate": 48000,
+      "video_frames": 240,
+      "audio_frames": 376,
+      "decode_ok": true,
+      "profile": "ntsc-fhd30-3m",
+      "expected_video_frames": 240,
+      "target_mbps": 3,
+      "container_mbps": 3.154,
+      "encode_wall_s": 2.259,
+      "pass": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "fps": "60000/1001",
+      "pixel_format": "yuv420p",
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "sample_rate": 48000,
+      "video_frames": 480,
+      "audio_frames": 376,
+      "decode_ok": true,
+      "profile": "ntsc-hd60-6m",
+      "expected_video_frames": 480,
+      "target_mbps": 6,
+      "container_mbps": 6.281,
+      "encode_wall_s": 2.221,
+      "pass": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "fps": "30000/1001",
+      "pixel_format": "yuv420p",
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "sample_rate": 48000,
+      "video_frames": 240,
+      "audio_frames": 376,
+      "decode_ok": true,
+      "profile": "ntsc-hd30-4m",
+      "expected_video_frames": 240,
+      "target_mbps": 4,
+      "container_mbps": 4.192,
+      "encode_wall_s": 1.443,
+      "pass": true
+    },
+    {
+      "width": 3840,
+      "height": 2160,
+      "fps": "25/1",
+      "pixel_format": "yuv420p",
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "sample_rate": 48000,
+      "video_frames": 200,
+      "audio_frames": 376,
+      "decode_ok": true,
+      "profile": "pal-4k25-12.5m",
+      "expected_video_frames": 200,
+      "target_mbps": 12.5,
+      "container_mbps": 12.824,
+      "encode_wall_s": 5.51,
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "fps": "50/1",
+      "pixel_format": "yuv420p",
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "sample_rate": 48000,
+      "video_frames": 400,
+      "audio_frames": 376,
+      "decode_ok": true,
+      "profile": "pal-fhd50-16m",
+      "expected_video_frames": 400,
+      "target_mbps": 16,
+      "container_mbps": 16.467,
+      "encode_wall_s": 3.54,
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "fps": "50/1",
+      "pixel_format": "yuv420p",
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "sample_rate": 48000,
+      "video_frames": 400,
+      "audio_frames": 376,
+      "decode_ok": true,
+      "profile": "pal-fhd50-8m",
+      "expected_video_frames": 400,
+      "target_mbps": 8,
+      "container_mbps": 8.304,
+      "encode_wall_s": 2.937,
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "fps": "25/1",
+      "pixel_format": "yuv420p",
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "sample_rate": 48000,
+      "video_frames": 200,
+      "audio_frames": 376,
+      "decode_ok": true,
+      "profile": "pal-fhd25-6m",
+      "expected_video_frames": 200,
+      "target_mbps": 6,
+      "container_mbps": 6.136,
+      "encode_wall_s": 2.097,
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "fps": "25/1",
+      "pixel_format": "yuv420p",
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "sample_rate": 48000,
+      "video_frames": 200,
+      "audio_frames": 376,
+      "decode_ok": true,
+      "profile": "pal-fhd25-3m",
+      "expected_video_frames": 200,
+      "target_mbps": 3,
+      "container_mbps": 3.149,
+      "encode_wall_s": 1.895,
+      "pass": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "fps": "50/1",
+      "pixel_format": "yuv420p",
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "sample_rate": 48000,
+      "video_frames": 400,
+      "audio_frames": 376,
+      "decode_ok": true,
+      "profile": "pal-hd50-6m",
+      "expected_video_frames": 400,
+      "target_mbps": 6,
+      "container_mbps": 6.277,
+      "encode_wall_s": 2.227,
+      "pass": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "fps": "25/1",
+      "pixel_format": "yuv420p",
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "sample_rate": 48000,
+      "video_frames": 200,
+      "audio_frames": 376,
+      "decode_ok": true,
+      "profile": "pal-hd25-4m",
+      "expected_video_frames": 200,
+      "target_mbps": 4,
+      "container_mbps": 4.157,
+      "encode_wall_s": 1.289,
+      "pass": true
+    }
+  ]
+}
