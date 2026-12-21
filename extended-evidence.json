@@ -1,0 +1,1424 @@
+{
+  "scope": "Independent host-side synthetic/local-loopback reference tests only. No native firmware migration or camera validation.",
+  "p1_soak_result": {
+    "scope": "independent local loopback synthetic testing, not camera or OEM",
+    "duration_s": 1800.23,
+    "video_frames": 45000,
+    "audio_frames": 84376,
+    "streams": {
+      "video": {
+        "packets": 45000,
+        "start_s": 0.021,
+        "end_s": 1800.021,
+        "max_gap_s": 0.04,
+        "monotonic": true
+      },
+      "audio": {
+        "packets": 84376,
+        "start_s": 0,
+        "end_s": 1800.021,
+        "max_gap_s": 0.022,
+        "monotonic": true
+      }
+    },
+    "decode_ok": true,
+    "end_av_delta_ms": 0,
+    "peak_sender_rss_mib": 235.38,
+    "steady_rss_first_mib": 235.37,
+    "steady_rss_last_mib": 235.38,
+    "steady_rss_range_mib": [
+      235.37,
+      235.38
+    ],
+    "sampled_cpu_core_equiv": 0.64,
+    "bytes": 1381555695,
+    "pass": true
+  },
+  "p1_soak_samples": [
+    {
+      "elapsed_s": 0,
+      "rss_mib": 0.24,
+      "cpu_s": 0,
+      "received_bytes": 0
+    },
+    {
+      "elapsed_s": 10,
+      "rss_mib": 235.3,
+      "cpu_s": 7.67,
+      "received_bytes": 7077888
+    },
+    {
+      "elapsed_s": 20.02,
+      "rss_mib": 235.32,
+      "cpu_s": 17.2,
+      "received_bytes": 14942208
+    },
+    {
+      "elapsed_s": 30.02,
+      "rss_mib": 235.35,
+      "cpu_s": 26.51,
+      "received_bytes": 22544384
+    },
+    {
+      "elapsed_s": 40.02,
+      "rss_mib": 235.37,
+      "cpu_s": 33.42,
+      "received_bytes": 30146560
+    },
+    {
+      "elapsed_s": 50.02,
+      "rss_mib": 235.37,
+      "cpu_s": 40.07,
+      "received_bytes": 38010880
+    },
+    {
+      "elapsed_s": 60.02,
+      "rss_mib": 235.37,
+      "cpu_s": 46.56,
+      "received_bytes": 45613056
+    },
+    {
+      "elapsed_s": 70.02,
+      "rss_mib": 235.37,
+      "cpu_s": 52.36,
+      "received_bytes": 53215232
+    },
+    {
+      "elapsed_s": 80.02,
+      "rss_mib": 235.37,
+      "cpu_s": 58.33,
+      "received_bytes": 61079552
+    },
+    {
+      "elapsed_s": 90.02,
+      "rss_mib": 235.37,
+      "cpu_s": 64.62,
+      "received_bytes": 68681728
+    },
+    {
+      "elapsed_s": 100.03,
+      "rss_mib": 235.37,
+      "cpu_s": 70.76,
+      "received_bytes": 76283904
+    },
+    {
+      "elapsed_s": 110.03,
+      "rss_mib": 235.37,
+      "cpu_s": 77.5,
+      "received_bytes": 84148224
+    },
+    {
+      "elapsed_s": 120.03,
+      "rss_mib": 235.37,
+      "cpu_s": 83.95,
+      "received_bytes": 91750400
+    },
+    {
+      "elapsed_s": 130.03,
+      "rss_mib": 235.37,
+      "cpu_s": 91.31,
+      "received_bytes": 99352576
+    },
+    {
+      "elapsed_s": 140.03,
+      "rss_mib": 235.37,
+      "cpu_s": 97.72,
+      "received_bytes": 107216896
+    },
+    {
+      "elapsed_s": 150.03,
+      "rss_mib": 235.37,
+      "cpu_s": 104.01,
+      "received_bytes": 114819072
+    },
+    {
+      "elapsed_s": 160.03,
+      "rss_mib": 235.37,
+      "cpu_s": 110.62,
+      "received_bytes": 122421248
+    },
+    {
+      "elapsed_s": 170.04,
+      "rss_mib": 235.37,
+      "cpu_s": 117.22,
+      "received_bytes": 130023424
+    },
+    {
+      "elapsed_s": 180.04,
+      "rss_mib": 235.37,
+      "cpu_s": 123.5,
+      "received_bytes": 137887744
+    },
+    {
+      "elapsed_s": 190.04,
+      "rss_mib": 235.37,
+      "cpu_s": 129.8,
+      "received_bytes": 145489920
+    },
+    {
+      "elapsed_s": 200.04,
+      "rss_mib": 235.37,
+      "cpu_s": 137.03,
+      "received_bytes": 153092096
+    },
+    {
+      "elapsed_s": 210.04,
+      "rss_mib": 235.37,
+      "cpu_s": 143.45,
+      "received_bytes": 160694272
+    },
+    {
+      "elapsed_s": 220.04,
+      "rss_mib": 235.37,
+      "cpu_s": 149,
+      "received_bytes": 168558592
+    },
+    {
+      "elapsed_s": 230.05,
+      "rss_mib": 235.37,
+      "cpu_s": 155.38,
+      "received_bytes": 176160768
+    },
+    {
+      "elapsed_s": 240.05,
+      "rss_mib": 235.37,
+      "cpu_s": 161.76,
+      "received_bytes": 183762944
+    },
+    {
+      "elapsed_s": 250.05,
+      "rss_mib": 235.37,
+      "cpu_s": 168.44,
+      "received_bytes": 191365120
+    },
+    {
+      "elapsed_s": 260.05,
+      "rss_mib": 235.37,
+      "cpu_s": 175.06,
+      "received_bytes": 199229440
+    },
+    {
+      "elapsed_s": 270.05,
+      "rss_mib": 235.37,
+      "cpu_s": 182.2,
+      "received_bytes": 206831616
+    },
+    {
+      "elapsed_s": 280.05,
+      "rss_mib": 235.37,
+      "cpu_s": 189.05,
+      "received_bytes": 214433792
+    },
+    {
+      "elapsed_s": 290.06,
+      "rss_mib": 235.37,
+      "cpu_s": 198.51,
+      "received_bytes": 222298112
+    },
+    {
+      "elapsed_s": 300.06,
+      "rss_mib": 235.37,
+      "cpu_s": 205.46,
+      "received_bytes": 229900288
+    },
+    {
+      "elapsed_s": 310.06,
+      "rss_mib": 235.37,
+      "cpu_s": 211.25,
+      "received_bytes": 237502464
+    },
+    {
+      "elapsed_s": 320.06,
+      "rss_mib": 235.37,
+      "cpu_s": 218.2,
+      "received_bytes": 245366784
+    },
+    {
+      "elapsed_s": 330.06,
+      "rss_mib": 235.37,
+      "cpu_s": 225.52,
+      "received_bytes": 252968960
+    },
+    {
+      "elapsed_s": 340.06,
+      "rss_mib": 235.37,
+      "cpu_s": 231.21,
+      "received_bytes": 260571136
+    },
+    {
+      "elapsed_s": 350.06,
+      "rss_mib": 235.37,
+      "cpu_s": 237.69,
+      "received_bytes": 268173312
+    },
+    {
+      "elapsed_s": 360.06,
+      "rss_mib": 235.37,
+      "cpu_s": 243.67,
+      "received_bytes": 276037632
+    },
+    {
+      "elapsed_s": 370.06,
+      "rss_mib": 235.37,
+      "cpu_s": 249.26,
+      "received_bytes": 283639808
+    },
+    {
+      "elapsed_s": 380.06,
+      "rss_mib": 235.37,
+      "cpu_s": 255.3,
+      "received_bytes": 291241984
+    },
+    {
+      "elapsed_s": 390.07,
+      "rss_mib": 235.37,
+      "cpu_s": 263.28,
+      "received_bytes": 298844160
+    },
+    {
+      "elapsed_s": 400.07,
+      "rss_mib": 235.37,
+      "cpu_s": 269.8,
+      "received_bytes": 306708480
+    },
+    {
+      "elapsed_s": 410.07,
+      "rss_mib": 235.37,
+      "cpu_s": 276.17,
+      "received_bytes": 314310656
+    },
+    {
+      "elapsed_s": 420.07,
+      "rss_mib": 235.37,
+      "cpu_s": 282.05,
+      "received_bytes": 321912832
+    },
+    {
+      "elapsed_s": 430.07,
+      "rss_mib": 235.37,
+      "cpu_s": 289.24,
+      "received_bytes": 329515008
+    },
+    {
+      "elapsed_s": 440.07,
+      "rss_mib": 235.37,
+      "cpu_s": 296.48,
+      "received_bytes": 337379328
+    },
+    {
+      "elapsed_s": 450.07,
+      "rss_mib": 235.37,
+      "cpu_s": 303.12,
+      "received_bytes": 344981504
+    },
+    {
+      "elapsed_s": 460.07,
+      "rss_mib": 235.37,
+      "cpu_s": 310.45,
+      "received_bytes": 352845824
+    },
+    {
+      "elapsed_s": 470.08,
+      "rss_mib": 235.37,
+      "cpu_s": 317.97,
+      "received_bytes": 360448000
+    },
+    {
+      "elapsed_s": 480.08,
+      "rss_mib": 235.37,
+      "cpu_s": 324.22,
+      "received_bytes": 368050176
+    },
+    {
+      "elapsed_s": 490.08,
+      "rss_mib": 235.37,
+      "cpu_s": 330.85,
+      "received_bytes": 375652352
+    },
+    {
+      "elapsed_s": 500.08,
+      "rss_mib": 235.37,
+      "cpu_s": 337.38,
+      "received_bytes": 383254528
+    },
+    {
+      "elapsed_s": 510.08,
+      "rss_mib": 235.37,
+      "cpu_s": 344.68,
+      "received_bytes": 391118848
+    },
+    {
+      "elapsed_s": 520.08,
+      "rss_mib": 235.37,
+      "cpu_s": 350.9,
+      "received_bytes": 398721024
+    },
+    {
+      "elapsed_s": 530.08,
+      "rss_mib": 235.37,
+      "cpu_s": 358.46,
+      "received_bytes": 406585344
+    },
+    {
+      "elapsed_s": 540.08,
+      "rss_mib": 235.37,
+      "cpu_s": 364.3,
+      "received_bytes": 414187520
+    },
+    {
+      "elapsed_s": 550.08,
+      "rss_mib": 235.37,
+      "cpu_s": 369.98,
+      "received_bytes": 421789696
+    },
+    {
+      "elapsed_s": 560.08,
+      "rss_mib": 235.37,
+      "cpu_s": 376.46,
+      "received_bytes": 429391872
+    },
+    {
+      "elapsed_s": 570.09,
+      "rss_mib": 235.37,
+      "cpu_s": 382.2,
+      "received_bytes": 436994048
+    },
+    {
+      "elapsed_s": 580.09,
+      "rss_mib": 235.37,
+      "cpu_s": 387.65,
+      "received_bytes": 444858368
+    },
+    {
+      "elapsed_s": 590.09,
+      "rss_mib": 235.37,
+      "cpu_s": 393.19,
+      "received_bytes": 452460544
+    },
+    {
+      "elapsed_s": 600.09,
+      "rss_mib": 235.37,
+      "cpu_s": 399.67,
+      "received_bytes": 460062720
+    },
+    {
+      "elapsed_s": 610.09,
+      "rss_mib": 235.37,
+      "cpu_s": 406.49,
+      "received_bytes": 467927040
+    },
+    {
+      "elapsed_s": 620.09,
+      "rss_mib": 235.37,
+      "cpu_s": 412.43,
+      "received_bytes": 475529216
+    },
+    {
+      "elapsed_s": 630.09,
+      "rss_mib": 235.37,
+      "cpu_s": 418.41,
+      "received_bytes": 483131392
+    },
+    {
+      "elapsed_s": 640.09,
+      "rss_mib": 235.37,
+      "cpu_s": 426.11,
+      "received_bytes": 490995712
+    },
+    {
+      "elapsed_s": 650.09,
+      "rss_mib": 235.37,
+      "cpu_s": 433.93,
+      "received_bytes": 498597888
+    },
+    {
+      "elapsed_s": 660.1,
+      "rss_mib": 235.37,
+      "cpu_s": 440.53,
+      "received_bytes": 506200064
+    },
+    {
+      "elapsed_s": 670.1,
+      "rss_mib": 235.37,
+      "cpu_s": 446.94,
+      "received_bytes": 513802240
+    },
+    {
+      "elapsed_s": 680.1,
+      "rss_mib": 235.37,
+      "cpu_s": 453.13,
+      "received_bytes": 521666560
+    },
+    {
+      "elapsed_s": 690.1,
+      "rss_mib": 235.37,
+      "cpu_s": 458.95,
+      "received_bytes": 529268736
+    },
+    {
+      "elapsed_s": 700.1,
+      "rss_mib": 235.37,
+      "cpu_s": 464.52,
+      "received_bytes": 536870912
+    },
+    {
+      "elapsed_s": 710.1,
+      "rss_mib": 235.37,
+      "cpu_s": 471.04,
+      "received_bytes": 544473088
+    },
+    {
+      "elapsed_s": 720.1,
+      "rss_mib": 235.37,
+      "cpu_s": 477.56,
+      "received_bytes": 552337408
+    },
+    {
+      "elapsed_s": 730.1,
+      "rss_mib": 235.37,
+      "cpu_s": 484,
+      "received_bytes": 559939584
+    },
+    {
+      "elapsed_s": 740.1,
+      "rss_mib": 235.37,
+      "cpu_s": 490.29,
+      "received_bytes": 567541760
+    },
+    {
+      "elapsed_s": 750.1,
+      "rss_mib": 235.37,
+      "cpu_s": 497.02,
+      "received_bytes": 575406080
+    },
+    {
+      "elapsed_s": 760.1,
+      "rss_mib": 235.37,
+      "cpu_s": 502.76,
+      "received_bytes": 583008256
+    },
+    {
+      "elapsed_s": 770.11,
+      "rss_mib": 235.37,
+      "cpu_s": 509.17,
+      "received_bytes": 590610432
+    },
+    {
+      "elapsed_s": 780.11,
+      "rss_mib": 235.37,
+      "cpu_s": 515.51,
+      "received_bytes": 598212608
+    },
+    {
+      "elapsed_s": 790.11,
+      "rss_mib": 235.37,
+      "cpu_s": 521.54,
+      "received_bytes": 606076928
+    },
+    {
+      "elapsed_s": 800.11,
+      "rss_mib": 235.37,
+      "cpu_s": 527.52,
+      "received_bytes": 613679104
+    },
+    {
+      "elapsed_s": 810.11,
+      "rss_mib": 235.37,
+      "cpu_s": 533.58,
+      "received_bytes": 621281280
+    },
+    {
+      "elapsed_s": 820.11,
+      "rss_mib": 235.37,
+      "cpu_s": 539.61,
+      "received_bytes": 629145600
+    },
+    {
+      "elapsed_s": 830.11,
+      "rss_mib": 235.37,
+      "cpu_s": 545.87,
+      "received_bytes": 636747776
+    },
+    {
+      "elapsed_s": 840.11,
+      "rss_mib": 235.37,
+      "cpu_s": 552.58,
+      "received_bytes": 644349952
+    },
+    {
+      "elapsed_s": 850.11,
+      "rss_mib": 235.37,
+      "cpu_s": 559.16,
+      "received_bytes": 651952128
+    },
+    {
+      "elapsed_s": 860.11,
+      "rss_mib": 235.37,
+      "cpu_s": 564.83,
+      "received_bytes": 659816448
+    },
+    {
+      "elapsed_s": 870.11,
+      "rss_mib": 235.37,
+      "cpu_s": 571.1,
+      "received_bytes": 667418624
+    },
+    {
+      "elapsed_s": 880.11,
+      "rss_mib": 235.37,
+      "cpu_s": 577.92,
+      "received_bytes": 675020800
+    },
+    {
+      "elapsed_s": 890.12,
+      "rss_mib": 235.37,
+      "cpu_s": 583.84,
+      "received_bytes": 682885120
+    },
+    {
+      "elapsed_s": 900.12,
+      "rss_mib": 235.37,
+      "cpu_s": 589.81,
+      "received_bytes": 690487296
+    },
+    {
+      "elapsed_s": 910.12,
+      "rss_mib": 235.37,
+      "cpu_s": 595.59,
+      "received_bytes": 698089472
+    },
+    {
+      "elapsed_s": 920.12,
+      "rss_mib": 235.37,
+      "cpu_s": 601.13,
+      "received_bytes": 705691648
+    },
+    {
+      "elapsed_s": 930.12,
+      "rss_mib": 235.37,
+      "cpu_s": 607.27,
+      "received_bytes": 713293824
+    },
+    {
+      "elapsed_s": 940.12,
+      "rss_mib": 235.37,
+      "cpu_s": 613.08,
+      "received_bytes": 721158144
+    },
+    {
+      "elapsed_s": 950.12,
+      "rss_mib": 235.37,
+      "cpu_s": 618.7,
+      "received_bytes": 728760320
+    },
+    {
+      "elapsed_s": 960.12,
+      "rss_mib": 235.37,
+      "cpu_s": 624.68,
+      "received_bytes": 736362496
+    },
+    {
+      "elapsed_s": 970.13,
+      "rss_mib": 235.37,
+      "cpu_s": 630.83,
+      "received_bytes": 744226816
+    },
+    {
+      "elapsed_s": 980.13,
+      "rss_mib": 235.37,
+      "cpu_s": 637.07,
+      "received_bytes": 751828992
+    },
+    {
+      "elapsed_s": 990.13,
+      "rss_mib": 235.37,
+      "cpu_s": 643.82,
+      "received_bytes": 759431168
+    },
+    {
+      "elapsed_s": 1000.13,
+      "rss_mib": 235.37,
+      "cpu_s": 650.43,
+      "received_bytes": 767295488
+    },
+    {
+      "elapsed_s": 1010.13,
+      "rss_mib": 235.37,
+      "cpu_s": 656.69,
+      "received_bytes": 774897664
+    },
+    {
+      "elapsed_s": 1020.14,
+      "rss_mib": 235.38,
+      "cpu_s": 663.51,
+      "received_bytes": 782499840
+    },
+    {
+      "elapsed_s": 1030.14,
+      "rss_mib": 235.38,
+      "cpu_s": 669.68,
+      "received_bytes": 790102016
+    },
+    {
+      "elapsed_s": 1040.14,
+      "rss_mib": 235.38,
+      "cpu_s": 676.4,
+      "received_bytes": 797966336
+    },
+    {
+      "elapsed_s": 1050.14,
+      "rss_mib": 235.38,
+      "cpu_s": 682.82,
+      "received_bytes": 805568512
+    },
+    {
+      "elapsed_s": 1060.14,
+      "rss_mib": 235.38,
+      "cpu_s": 688.51,
+      "received_bytes": 813170688
+    },
+    {
+      "elapsed_s": 1070.14,
+      "rss_mib": 235.38,
+      "cpu_s": 695.51,
+      "received_bytes": 820772864
+    },
+    {
+      "elapsed_s": 1080.14,
+      "rss_mib": 235.38,
+      "cpu_s": 702.08,
+      "received_bytes": 828637184
+    },
+    {
+      "elapsed_s": 1090.14,
+      "rss_mib": 235.38,
+      "cpu_s": 708.29,
+      "received_bytes": 836239360
+    },
+    {
+      "elapsed_s": 1100.14,
+      "rss_mib": 235.38,
+      "cpu_s": 715.76,
+      "received_bytes": 843841536
+    },
+    {
+      "elapsed_s": 1110.15,
+      "rss_mib": 235.38,
+      "cpu_s": 722.52,
+      "received_bytes": 851705856
+    },
+    {
+      "elapsed_s": 1120.15,
+      "rss_mib": 235.38,
+      "cpu_s": 729.85,
+      "received_bytes": 859308032
+    },
+    {
+      "elapsed_s": 1130.15,
+      "rss_mib": 235.38,
+      "cpu_s": 737.66,
+      "received_bytes": 866910208
+    },
+    {
+      "elapsed_s": 1140.15,
+      "rss_mib": 235.38,
+      "cpu_s": 743.9,
+      "received_bytes": 874774528
+    },
+    {
+      "elapsed_s": 1150.15,
+      "rss_mib": 235.38,
+      "cpu_s": 750.33,
+      "received_bytes": 882376704
+    },
+    {
+      "elapsed_s": 1160.15,
+      "rss_mib": 235.38,
+      "cpu_s": 756.53,
+      "received_bytes": 889978880
+    },
+    {
+      "elapsed_s": 1170.15,
+      "rss_mib": 235.38,
+      "cpu_s": 762.3,
+      "received_bytes": 897581056
+    },
+    {
+      "elapsed_s": 1180.16,
+      "rss_mib": 235.38,
+      "cpu_s": 768.07,
+      "received_bytes": 905445376
+    },
+    {
+      "elapsed_s": 1190.16,
+      "rss_mib": 235.38,
+      "cpu_s": 775.73,
+      "received_bytes": 913047552
+    },
+    {
+      "elapsed_s": 1200.16,
+      "rss_mib": 235.38,
+      "cpu_s": 782.22,
+      "received_bytes": 920649728
+    },
+    {
+      "elapsed_s": 1210.16,
+      "rss_mib": 235.38,
+      "cpu_s": 788.11,
+      "received_bytes": 928251904
+    },
+    {
+      "elapsed_s": 1220.16,
+      "rss_mib": 235.38,
+      "cpu_s": 794.05,
+      "received_bytes": 936116224
+    },
+    {
+      "elapsed_s": 1230.16,
+      "rss_mib": 235.38,
+      "cpu_s": 800.05,
+      "received_bytes": 943718400
+    },
+    {
+      "elapsed_s": 1240.16,
+      "rss_mib": 235.38,
+      "cpu_s": 806.77,
+      "received_bytes": 951320576
+    },
+    {
+      "elapsed_s": 1250.16,
+      "rss_mib": 235.38,
+      "cpu_s": 813.09,
+      "received_bytes": 958922752
+    },
+    {
+      "elapsed_s": 1260.16,
+      "rss_mib": 235.38,
+      "cpu_s": 819.07,
+      "received_bytes": 966787072
+    },
+    {
+      "elapsed_s": 1270.16,
+      "rss_mib": 235.38,
+      "cpu_s": 824.7,
+      "received_bytes": 974389248
+    },
+    {
+      "elapsed_s": 1280.17,
+      "rss_mib": 235.38,
+      "cpu_s": 833.02,
+      "received_bytes": 982253568
+    },
+    {
+      "elapsed_s": 1290.17,
+      "rss_mib": 235.38,
+      "cpu_s": 840.85,
+      "received_bytes": 989855744
+    },
+    {
+      "elapsed_s": 1300.17,
+      "rss_mib": 235.38,
+      "cpu_s": 849.05,
+      "received_bytes": 997457920
+    },
+    {
+      "elapsed_s": 1310.17,
+      "rss_mib": 235.38,
+      "cpu_s": 859.56,
+      "received_bytes": 1005060096
+    },
+    {
+      "elapsed_s": 1320.17,
+      "rss_mib": 235.38,
+      "cpu_s": 866.77,
+      "received_bytes": 1012924416
+    },
+    {
+      "elapsed_s": 1330.17,
+      "rss_mib": 235.38,
+      "cpu_s": 873.66,
+      "received_bytes": 1020526592
+    },
+    {
+      "elapsed_s": 1340.18,
+      "rss_mib": 235.38,
+      "cpu_s": 881.75,
+      "received_bytes": 1028128768
+    },
+    {
+      "elapsed_s": 1350.18,
+      "rss_mib": 235.38,
+      "cpu_s": 887.85,
+      "received_bytes": 1035730944
+    },
+    {
+      "elapsed_s": 1360.18,
+      "rss_mib": 235.38,
+      "cpu_s": 893.74,
+      "received_bytes": 1043595264
+    },
+    {
+      "elapsed_s": 1370.18,
+      "rss_mib": 235.38,
+      "cpu_s": 900.02,
+      "received_bytes": 1051197440
+    },
+    {
+      "elapsed_s": 1380.18,
+      "rss_mib": 235.38,
+      "cpu_s": 906.44,
+      "received_bytes": 1058799616
+    },
+    {
+      "elapsed_s": 1390.19,
+      "rss_mib": 235.38,
+      "cpu_s": 913,
+      "received_bytes": 1066663936
+    },
+    {
+      "elapsed_s": 1400.19,
+      "rss_mib": 235.38,
+      "cpu_s": 919.28,
+      "received_bytes": 1074266112
+    },
+    {
+      "elapsed_s": 1410.19,
+      "rss_mib": 235.38,
+      "cpu_s": 925.4,
+      "received_bytes": 1081868288
+    },
+    {
+      "elapsed_s": 1420.19,
+      "rss_mib": 235.38,
+      "cpu_s": 931.45,
+      "received_bytes": 1089470464
+    },
+    {
+      "elapsed_s": 1430.19,
+      "rss_mib": 235.38,
+      "cpu_s": 937.22,
+      "received_bytes": 1097334784
+    },
+    {
+      "elapsed_s": 1440.19,
+      "rss_mib": 235.38,
+      "cpu_s": 942.89,
+      "received_bytes": 1104936960
+    },
+    {
+      "elapsed_s": 1450.19,
+      "rss_mib": 235.38,
+      "cpu_s": 948.6,
+      "received_bytes": 1112539136
+    },
+    {
+      "elapsed_s": 1460.19,
+      "rss_mib": 235.38,
+      "cpu_s": 954.99,
+      "received_bytes": 1120403456
+    },
+    {
+      "elapsed_s": 1470.19,
+      "rss_mib": 235.38,
+      "cpu_s": 961.36,
+      "received_bytes": 1128005632
+    },
+    {
+      "elapsed_s": 1480.2,
+      "rss_mib": 235.38,
+      "cpu_s": 967.53,
+      "received_bytes": 1135607808
+    },
+    {
+      "elapsed_s": 1490.2,
+      "rss_mib": 235.38,
+      "cpu_s": 973.38,
+      "received_bytes": 1143209984
+    },
+    {
+      "elapsed_s": 1500.2,
+      "rss_mib": 235.38,
+      "cpu_s": 979.2,
+      "received_bytes": 1151074304
+    },
+    {
+      "elapsed_s": 1510.2,
+      "rss_mib": 235.38,
+      "cpu_s": 985.23,
+      "received_bytes": 1158676480
+    },
+    {
+      "elapsed_s": 1520.2,
+      "rss_mib": 235.38,
+      "cpu_s": 991.33,
+      "received_bytes": 1166278656
+    },
+    {
+      "elapsed_s": 1530.2,
+      "rss_mib": 235.38,
+      "cpu_s": 997.17,
+      "received_bytes": 1173880832
+    },
+    {
+      "elapsed_s": 1540.2,
+      "rss_mib": 235.38,
+      "cpu_s": 1003.37,
+      "received_bytes": 1181745152
+    },
+    {
+      "elapsed_s": 1550.2,
+      "rss_mib": 235.38,
+      "cpu_s": 1009.14,
+      "received_bytes": 1189347328
+    },
+    {
+      "elapsed_s": 1560.2,
+      "rss_mib": 235.38,
+      "cpu_s": 1014.98,
+      "received_bytes": 1196949504
+    },
+    {
+      "elapsed_s": 1570.21,
+      "rss_mib": 235.38,
+      "cpu_s": 1020.77,
+      "received_bytes": 1204551680
+    },
+    {
+      "elapsed_s": 1580.21,
+      "rss_mib": 235.38,
+      "cpu_s": 1026.56,
+      "received_bytes": 1212416000
+    },
+    {
+      "elapsed_s": 1590.21,
+      "rss_mib": 235.38,
+      "cpu_s": 1032.52,
+      "received_bytes": 1220018176
+    },
+    {
+      "elapsed_s": 1600.21,
+      "rss_mib": 235.38,
+      "cpu_s": 1038.9,
+      "received_bytes": 1227882496
+    },
+    {
+      "elapsed_s": 1610.21,
+      "rss_mib": 235.38,
+      "cpu_s": 1045.11,
+      "received_bytes": 1235484672
+    },
+    {
+      "elapsed_s": 1620.21,
+      "rss_mib": 235.38,
+      "cpu_s": 1051.18,
+      "received_bytes": 1243086848
+    },
+    {
+      "elapsed_s": 1630.21,
+      "rss_mib": 235.38,
+      "cpu_s": 1057.4,
+      "received_bytes": 1250689024
+    },
+    {
+      "elapsed_s": 1640.21,
+      "rss_mib": 235.38,
+      "cpu_s": 1063.66,
+      "received_bytes": 1258553344
+    },
+    {
+      "elapsed_s": 1650.22,
+      "rss_mib": 235.38,
+      "cpu_s": 1069.78,
+      "received_bytes": 1266155520
+    },
+    {
+      "elapsed_s": 1660.22,
+      "rss_mib": 235.38,
+      "cpu_s": 1076.1,
+      "received_bytes": 1273757696
+    },
+    {
+      "elapsed_s": 1670.22,
+      "rss_mib": 235.38,
+      "cpu_s": 1082.68,
+      "received_bytes": 1281359872
+    },
+    {
+      "elapsed_s": 1680.22,
+      "rss_mib": 235.38,
+      "cpu_s": 1089.67,
+      "received_bytes": 1289224192
+    },
+    {
+      "elapsed_s": 1690.22,
+      "rss_mib": 235.38,
+      "cpu_s": 1095.48,
+      "received_bytes": 1296826368
+    },
+    {
+      "elapsed_s": 1700.22,
+      "rss_mib": 235.38,
+      "cpu_s": 1101.06,
+      "received_bytes": 1304428544
+    },
+    {
+      "elapsed_s": 1710.22,
+      "rss_mib": 235.38,
+      "cpu_s": 1107.05,
+      "received_bytes": 1312292864
+    },
+    {
+      "elapsed_s": 1720.22,
+      "rss_mib": 235.38,
+      "cpu_s": 1113.14,
+      "received_bytes": 1319895040
+    },
+    {
+      "elapsed_s": 1730.23,
+      "rss_mib": 235.38,
+      "cpu_s": 1119.36,
+      "received_bytes": 1327759360
+    },
+    {
+      "elapsed_s": 1740.23,
+      "rss_mib": 235.38,
+      "cpu_s": 1125.11,
+      "received_bytes": 1335361536
+    },
+    {
+      "elapsed_s": 1750.23,
+      "rss_mib": 235.38,
+      "cpu_s": 1130.71,
+      "received_bytes": 1342963712
+    },
+    {
+      "elapsed_s": 1760.23,
+      "rss_mib": 235.38,
+      "cpu_s": 1136.35,
+      "received_bytes": 1350565888
+    },
+    {
+      "elapsed_s": 1770.23,
+      "rss_mib": 235.38,
+      "cpu_s": 1141.8,
+      "received_bytes": 1358168064
+    },
+    {
+      "elapsed_s": 1780.23,
+      "rss_mib": 235.38,
+      "cpu_s": 1147.38,
+      "received_bytes": 1366032384
+    },
+    {
+      "elapsed_s": 1790.23,
+      "rss_mib": 235.38,
+      "cpu_s": 1152.79,
+      "received_bytes": 1373634560
+    }
+  ],
+  "p3-input-adapter-result": {
+    "scope": "independent file-based synthetic video and PCM input, not camera or native SDK; offline adapter only",
+    "positive": [
+      {
+        "input_format": "yuv420p",
+        "frames": 50,
+        "sample_frames": 96000,
+        "frame_bytes": 1382400,
+        "duration_s": 2,
+        "video_frames": 50,
+        "output_format": "yuv420p",
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "channels": 2,
+        "pass": true
+      },
+      {
+        "input_format": "nv12",
+        "frames": 50,
+        "sample_frames": 96000,
+        "frame_bytes": 1382400,
+        "duration_s": 2,
+        "video_frames": 50,
+        "output_format": "yuv420p",
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "channels": 2,
+        "pass": true
+      },
+      {
+        "input_format": "yuyv422",
+        "frames": 50,
+        "sample_frames": 96000,
+        "frame_bytes": 1843200,
+        "duration_s": 2,
+        "video_frames": 50,
+        "output_format": "yuv420p",
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "channels": 2,
+        "pass": true
+      }
+    ],
+    "negative": [
+      {
+        "test": "truncated_video",
+        "rejected": true,
+        "reason": "incomplete video frame"
+      },
+      {
+        "test": "odd_width",
+        "rejected": true,
+        "reason": "unsupported shape or pixel format"
+      },
+      {
+        "test": "unsupported_format",
+        "rejected": true,
+        "reason": "unsupported shape or pixel format"
+      },
+      {
+        "test": "audio_mismatch",
+        "rejected": true,
+        "reason": "video and audio duration mismatch"
+      }
+    ],
+    "pass": true
+  },
+  "p2-latency-pressure-result": {
+    "scope": "independent loopback video-only timing, paired pre-encode log emission with decoder frame log receipt; includes buffering and process scheduling; not sensor/HDMI/native camera latency; both runs concurrent with endurance stream",
+    "results": [
+      {
+        "scenario": "concurrent-soak-reference",
+        "background_hash_workers": 0,
+        "concurrent_soak": true,
+        "sender_exit": 0,
+        "receiver_exit": 0,
+        "sent_frames": 201,
+        "decoded_frames": 200,
+        "matched_frames": 200,
+        "first_frame_ms": 432.4,
+        "steady_median_ms": 374.51,
+        "steady_p95_ms": 417.2,
+        "max_latency_ms": 438.44,
+        "sampled_peak_RSS_MiB": 129.64,
+        "sampled_cpu_core_equiv": 0.78,
+        "wall_s": 7.95,
+        "pass": false
+      },
+      {
+        "scenario": "controlled-two-worker-pressure",
+        "background_hash_workers": 2,
+        "concurrent_soak": true,
+        "sender_exit": 0,
+        "receiver_exit": 0,
+        "sent_frames": 201,
+        "decoded_frames": 200,
+        "matched_frames": 200,
+        "first_frame_ms": 310.01,
+        "steady_median_ms": 377.9,
+        "steady_p95_ms": 399.09,
+        "max_latency_ms": 441.55,
+        "sampled_peak_RSS_MiB": 129.63,
+        "sampled_cpu_core_equiv": 0.82,
+        "wall_s": 8.1,
+        "pass": false
+      }
+    ]
+  },
+  "p2-latency-pressure-refined": {
+    "scope": "independent loopback VIDEO-only timing, paired source-frame filter log with decoder frame log; includes buffering/scheduling; not sensor or actual hardware latency; concurrent with soak; source explicitly generates exactly 200 frames",
+    "results": [
+      {
+        "scenario": "concurrent-soak-reference",
+        "background_hash_workers": 0,
+        "concurrent_soak": true,
+        "sender_exit": 0,
+        "receiver_exit": 0,
+        "sent_frames": 200,
+        "decoded_frames": 200,
+        "matched_frames": 200,
+        "first_frame_ms": 282.88,
+        "steady_median_ms": 373.61,
+        "steady_p95_ms": 413.1,
+        "max_latency_ms": 435.05,
+        "sampled_peak_RSS_MiB": 117.63,
+        "sampled_cpu_core_equiv": 0.76,
+        "wall_s": 7.95,
+        "pass": true
+      },
+      {
+        "scenario": "controlled-two-worker-pressure",
+        "background_hash_workers": 2,
+        "concurrent_soak": true,
+        "sender_exit": 0,
+        "receiver_exit": 0,
+        "sent_frames": 200,
+        "decoded_frames": 200,
+        "matched_frames": 200,
+        "first_frame_ms": 169.11,
+        "steady_median_ms": 377.96,
+        "steady_p95_ms": 415.3,
+        "max_latency_ms": 431.2,
+        "sampled_peak_RSS_MiB": 117.65,
+        "sampled_cpu_core_equiv": 0.81,
+        "wall_s": 7.87,
+        "pass": true
+      }
+    ],
+    "pass": true
+  },
+  "p1-jitter-result": {
+    "scope": "local application-layer forwarding jitter and two 600ms pauses; TCP bytes not dropped/reordered; no claim of physical packet loss simulation",
+    "relay": {
+      "delayed_chunks": 545,
+      "simulated_pause_seconds": [
+        0.6,
+        0.6
+      ],
+      "forwarded_bytes": 7726752
+    },
+    "video_frames": 250,
+    "audio_frames": 470,
+    "sender_exit": 0,
+    "receiver_exit": 0,
+    "decode_ok": true,
+    "events": [
+      {
+        "event": "configured",
+        "elapsed_s": 0,
+        "profile": "pal-fhd25-6m",
+        "connection_class": "usb",
+        "source": "synthetic"
+      },
+      {
+        "event": "connecting",
+        "elapsed_s": 0,
+        "attempt": 1
+      },
+      {
+        "event": "streaming",
+        "elapsed_s": 0.97,
+        "attempt": 1,
+        "frame": 11
+      },
+      {
+        "event": "attempt_end",
+        "elapsed_s": 10.083,
+        "attempt": 1,
+        "exit_code": 0,
+        "frames_reported": 250,
+        "peak_rss_mib": 229.37,
+        "reason": "exit"
+      },
+      {
+        "event": "finished",
+        "elapsed_s": 10.083,
+        "attempt": 1
+      }
+    ],
+    "pass": true
+  },
+  "p3_jpeg_result": {
+    "scope": "synthetic JPEG sequences and synthetic silence; no SDK DLL execution, no real camera, local loopback only",
+    "cases": [
+      {
+        "input_size": [
+          640,
+          480
+        ],
+        "input_frames": 100,
+        "fps": 25,
+        "output_size": [
+          1280,
+          720
+        ],
+        "audio_source": "synthetic silence, not camera audio",
+        "decoded_video_frames": 100,
+        "decoded_audio_frames": 188,
+        "video_codec": "h264",
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_codec": "aac",
+        "audio_channels": 2,
+        "decode_ok": true,
+        "max_display_pts_gap_s": 0.04,
+        "receiver_bytes": 156334,
+        "pass": true
+      },
+      {
+        "input_size": [
+          1280,
+          720
+        ],
+        "input_frames": 100,
+        "fps": 25,
+        "output_size": [
+          1280,
+          720
+        ],
+        "audio_source": "synthetic silence, not camera audio",
+        "decoded_video_frames": 100,
+        "decoded_audio_frames": 188,
+        "video_codec": "h264",
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_codec": "aac",
+        "audio_channels": 2,
+        "decode_ok": true,
+        "max_display_pts_gap_s": 0.04,
+        "receiver_bytes": 64081,
+        "pass": true
+      },
+      {
+        "input_size": [
+          1920,
+          1080
+        ],
+        "input_frames": 120,
+        "fps": 30,
+        "output_size": [
+          1280,
+          720
+        ],
+        "audio_source": "synthetic silence, not camera audio",
+        "decoded_video_frames": 120,
+        "decoded_audio_frames": 188,
+        "video_codec": "h264",
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_codec": "aac",
+        "audio_channels": 2,
+        "decode_ok": true,
+        "max_display_pts_gap_s": 0.034,
+        "receiver_bytes": 60548,
+        "pass": true
+      }
+    ],
+    "negative_cases": [
+      {
+        "case": "truncated JPEG",
+        "rejected": true
+      },
+      {
+        "case": "non-JPEG",
+        "rejected": true
+      },
+      {
+        "case": "corrupt JPEG",
+        "rejected": true
+      },
+      {
+        "case": "non-loopback destination",
+        "rejected": true
+      },
+      {
+        "case": "missing frame index",
+        "rejected": true
+      },
+      {
+        "case": "resolution change",
+        "rejected": true
+      }
+    ],
+    "pass": true
+  }
+}
